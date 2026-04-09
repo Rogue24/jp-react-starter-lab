@@ -1,5 +1,7 @@
 # jp-react-starter-lab
 
+> 🤖 本项目由 Codex 自动构建与生成，作为 React 学习与实验示例工程。
+
 这是一个为 React 新手准备的中文教学工程，使用 `Vite + React + React Router + Framer Motion` 搭建。
 
 ## 你可以在这个项目里学到什么
