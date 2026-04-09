@@ -1,0 +1,201 @@
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.app-shell.focus-mode {
+  background:
+    radial-gradient(circle at top left, rgba(21, 131, 255, 0.11), transparent 32%),
+    linear-gradient(180deg, #f6fbff 0%, #edf5ff 100%);
+}
+
+.ambient {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(24px);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.ambient-left {
+  width: 320px;
+  height: 320px;
+  top: 120px;
+  left: -90px;
+  background: rgba(21, 131, 255, 0.12);
+}
+
+.ambient-right {
+  width: 280px;
+  height: 280px;
+  top: 260px;
+  right: -60px;
+  background: rgba(0, 197, 255, 0.14);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 20px 0 10px;
+}
+
+.topbar-inner {
+  width: var(--content-width);
+  margin: 0 auto;
+  padding: 16px 18px;
+  display: grid;
+  grid-template-columns: 1.1fr auto auto;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--surface-line);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-soft);
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+}
+
+.brand-kicker,
+.route-hint-label,
+.section-kicker,
+.panel-kicker,
+.overview-label {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.brand-title {
+  font-family:
+    'Avenir Next', 'SF Pro Display', 'PingFang SC', 'Microsoft YaHei',
+    sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.topbar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-pill {
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.56);
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.nav-pill:hover {
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+.nav-pill-active {
+  color: var(--accent-deep);
+  background: var(--accent-soft);
+  box-shadow: inset 0 0 0 1px rgba(21, 131, 255, 0.14);
+}
+
+.topbar-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.status-badge,
+.status-inline {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.status-badge {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.56);
+}
+
+.page-frame {
+  width: var(--content-width);
+  margin: 0 auto;
+  padding-bottom: 80px;
+}
+
+.route-hint {
+  width: fit-content;
+  margin: 22px 0 0;
+  padding: 10px 14px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--surface-line);
+  background: rgba(255, 255, 255, 0.62);
+  color: var(--text-secondary);
+}
+
+.route-hint strong {
+  color: var(--text-primary);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 1100px) {
+  .topbar-inner {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+
+  .topbar-status {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --content-width: min(100vw - 24px, 100vw);
+  }
+
+  .topbar {
+    padding-top: 14px;
+  }
+
+  .topbar-inner {
+    padding: 14px;
+    border-radius: 20px;
+  }
+
+  .brand-mark {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-title {
+    font-size: 1rem;
+  }
+
+  .route-hint {
+    width: 100%;
+    margin-top: 18px;
+  }
+}

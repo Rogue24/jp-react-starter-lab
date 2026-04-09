@@ -1,0 +1,13 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="96" height="96" rx="28" fill="url(#paint0_linear_207_14)"/>
+  <circle cx="48" cy="48" r="12" fill="white"/>
+  <path d="M24 48C24 35.8497 34.0589 26 46.4667 26H49.5333C61.9411 26 72 35.8497 72 48C72 60.1503 61.9411 70 49.5333 70H46.4667C34.0589 70 24 60.1503 24 48Z" stroke="white" stroke-opacity="0.7" stroke-width="4"/>
+  <path d="M32.4436 33.1795C42.9665 27.1044 56.5323 30.6416 62.7411 41.0804L64.2744 43.6569C70.4832 54.0957 66.9851 67.4836 56.4622 73.5586C45.9393 79.6337 32.3735 76.0965 26.1647 65.6577L24.6314 63.0812C18.4226 52.6424 21.9207 39.2545 32.4436 33.1795Z" stroke="white" stroke-opacity="0.7" stroke-width="4"/>
+  <path d="M32.4436 62.8205C21.9207 56.7455 18.4226 43.3576 24.6314 32.9188L26.1647 30.3423C32.3735 19.9035 45.9393 16.3663 56.4622 22.4414C66.9851 28.5164 70.4832 41.9043 64.2744 52.3431L62.7411 54.9196C56.5323 65.3584 42.9665 68.8956 32.4436 62.8205Z" stroke="white" stroke-opacity="0.7" stroke-width="4"/>
+  <defs>
+    <linearGradient id="paint0_linear_207_14" x1="13" y1="8.5" x2="84.5" y2="87.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60C7FF"/>
+      <stop offset="1" stop-color="#0D67D0"/>
+    </linearGradient>
+  </defs>
+</svg>
